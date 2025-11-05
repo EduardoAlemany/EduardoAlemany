@@ -32,23 +32,13 @@ Bases de datos con **PostgreSQL/pgAdmin** · Aprendiendo **PHP/Laravel**
 
 ## 📊 Estadísticas
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tu-usuario&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tu-usuario&layout=compact&theme=radical)
-
----
-
-## 🌟 Proyectos destacados
-
-- 🔗 [Aplicación Angular + Django](https://github.com/tu-usuario/tu-repo1)  
-- 🔗 [Next.js SSR con PostgreSQL](https://github.com/tu-usuario/tu-repo2)  
-- 🔗 [Laravel Learning Journey](https://github.com/tu-usuario/tu-repo3)  
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=EduardoAlemany&show_icons=true&theme=radical)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=EduardoAlemany&layout=compact&theme=radical)
 
 ---
 
 ## 📫 Contacto
-
-[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tu-usuario)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tu-perfil)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-email@ejemplo.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eduxxxeduxxx@ejemplo.com)
 
 </div>
